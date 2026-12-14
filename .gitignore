@@ -1,0 +1,7 @@
+target/
+rushhour.db
+rushhour.db-shm
+rushhour.db-wal
+.idea/
+.vscode/
+*.iml
