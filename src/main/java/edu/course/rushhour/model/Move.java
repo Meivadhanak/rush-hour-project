@@ -20,4 +20,17 @@ public record Move(String vehicleId, int distance, boolean exit) {
         }
         Objects.requireNonNull(vehicleId);
     }
+
+    /**
+     * Shows the move in the same form that a player types into the console.
+     *
+     * @return simple console command, such as "move H -1" or "exit H"
+     */
+    @Override
+    public String toString() {
+        if (exit) {
+            return "exit " + vehicleId;
+        }
+        return "move " + vehicleId + " " + distance;
+    }
 }
